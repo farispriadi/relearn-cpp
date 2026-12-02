@@ -1,0 +1,98 @@
+# ==========================================
+# 1. UNREAL ENGINE 5 (Berlaku di semua subfolder)
+# ==========================================
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Script/
+Platforms/
+
+# Folder Build UE5 hanya menyimpan metadata packaging, abaikan hasil compile-nya
+**/Build/Receipts/
+
+# File solusi IDE yang di-generate otomatis oleh Unreal Engine
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.xcworkspace
+*.xcodeproj
+Makefile
+CMakeLists.txt.user
+*.code-workspace
+compile_commands.json
+
+# Backup & crash dumps UE5
+*.tmp
+*.log
+*.dmp
+*.pdb
+*.ilk
+
+# ==========================================
+# 2. C++ PURE / CLI PROJECTS (Modul 1: MSVC, GCC, Clang, CMake)
+# ==========================================
+# Folder build standar C++ & CMake
+build/
+out/
+cmake-build-*/
+x64/
+x86/
+Debug/
+Release/
+
+# File objek & executable hasil compile
+*.o
+*.obj
+*.exe
+*.out
+*.app
+*.pch
+*.idb
+*.exp
+*.lib
+*.a
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Pengecualian: Jangan abaikan model 3D berformat .obj di dalam folder aset/Content
+!**/Content/**/*.obj
+!**/Assets/**/*.obj
+
+# ==========================================
+# 3. PACKAGING & DEPLOYMENT OUTPUT (Modul 5)
+# ==========================================
+# Folder hasil RunUAT dan default output Inno Setup
+**/Packaged/
+**/Releases/
+05-packaging-deployment/**/Output/
+*.pak
+*.utoc
+*.ucas
+
+# ==========================================
+# 4. IDE & TEXT EDITORS
+# ==========================================
+.vs/
+.idea/
+.vscode/ipch/
+.vscode/*.log
+*.swp
+*.swo
+*~
+
+# ==========================================
+# 5. SISTEM OPERASI
+# ==========================================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
